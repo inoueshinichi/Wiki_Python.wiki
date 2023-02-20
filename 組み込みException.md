@@ -6,10 +6,10 @@
 | :-- | :-- | :-- |
 | BaseException | - | すべてのExceptionの基底クラス |
 | Exception | - | すべてのnon-exitなExceptionの基底クラス |
-| ArithmeticError | Hard | OverflowErrorやZeroDivisionErrorの基底クラス |
-| FloatingPointError | Hard | 浮動小数点数例外 |
-| OverflowError | Hard | バッファオーバーフロー例外 |
-| ZeroDivisionError | Hard | ゼロ除算例外 |
+| ArithmeticError | **Hard **| OverflowErrorやZeroDivisionErrorの基底クラス |
+| FloatingPointError | **Hard **| 浮動小数点数例外 |
+| OverflowError | **Hard **| バッファオーバーフロー例外 |
+| ZeroDivisionError | **Hard **| ゼロ除算例外 |
 | AssertionError | Soft | assert失敗時例外 |
 | AttributeError | Soft | attributeの参照や代入に失敗時例外 |
 | BufferError | Soft | Buffer操作失敗時例外 |
@@ -19,7 +19,7 @@
 | LookupError | Soft | IndexError, KeyErrorの親クラス |
 | IndexError | Soft | 範囲外のindexを参照 |
 | KeyError | Soft | 存在しない辞書のキーを参照 |
-| MemoryError | Hard | メモリ不足例外 |
+| MemoryError | **Hard **| メモリ不足例外 |
 | NameError | Soft | 存在しない名前（ローカル変数等）を参照 |
 | UnboundLocalError | Soft | 代入されていない変数を参照(ダングリングポインタの参照) |
 | OSError | Soft | システム関数エラー |
