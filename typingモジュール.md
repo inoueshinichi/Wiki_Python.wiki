@@ -1,6 +1,6 @@
 ### 参考
-+ 
-+ 
++ Python 3.9 typing https://docs.python.org/ja/3.9/library/typing.html
++ typing_extentions https://github.com/python/typing_extensions
 + 
 
 ### 機能一覧
