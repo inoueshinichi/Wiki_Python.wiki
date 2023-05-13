@@ -1,6 +1,9 @@
-### 基礎
+### 参考
 + レイアウト https://qiita.com/suzukiry/items/90167693f142ebb55a7d
 + 
+
+### エラー対応
++ export DISPLAY=:0 https://qiita.com/bunnyhopper_isolated/items/82d3cff134aae03f39a0
 + 
 
 ### 日本語対応
@@ -35,7 +38,35 @@ import matplotlib.pyplot as plt
 import japanize_matplotlib # 外部ライブラリをインポートする フォントは`IPA` 
 ```
 
+# 使い方
 
+### グラフのタイトル
+plt.title(str, loc='center')
++ loc='center'
++ loc='left'
++ loc='right'
 
-### エラー対応
-+ export DISPLAY=:0 https://qiita.com/bunnyhopper_isolated/items/82d3cff134aae03f39a0
+### 表示範囲(定義域と値域)
++ 両軸の表示範囲を取得  
+`xmin,xmax,ymin,ymax = plt.axis()`
+
++ 両軸の表示範囲の設定  
+`plt.axis(xmin,xmax,ymin,ymax)`
+
++ 軸毎に範囲を設定
+```
+plt.xlim(xmin,xmax)
+plt.ylim(ymin,ymax)
+plt.xlim(xmax=10) # xminは変わらない
+plt.xlim(xmin=0) # xmaxは変わらない
+```
+
++ 軸設定
+```
+# 目盛り
+ax = plt.gca()
+ax.xaxis.set_ticks_position("bottom") # 目盛りは軸の下
+
+# 枠と目盛りを消去
+plt.axis("off")
+```
